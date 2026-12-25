@@ -1,0 +1,12 @@
+{
+  "name": "prophunt-3d-signaling",
+  "version": "1.0.0",
+  "description": "Lightweight WebRTC room-code signaling server for Prop Hunt 3D",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
